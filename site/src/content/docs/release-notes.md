@@ -7,6 +7,88 @@ What's new and fixed in each version, newest first. Abstractica
 [updates itself](/getting-started/install/#updates); every installer is on the
 [releases page](https://github.com/elsewares/abstractica-releases/releases).
 
+## v1.0.0-beta.2
+
+*Released 30 November 2026* · [Download](https://github.com/elsewares/abstractica-releases/releases/tag/v1.0.0-beta.2)
+
+The second build of 1.0, aimed at people who have never played Ironsworn or Starforged.
+
+### A guided tutorial for new players
+
+The first time you open Abstractica with no campaigns, the campaign list offers to walk you
+through your first one: choosing a game, setting it up, writing an opening, and making your first
+move. It takes about fifteen minutes. A small card beside the screen points at what to use next
+and explains it. When you ask, it can open the right panel or dialog, or drop in a suggested
+opening, but it never rolls, chooses, or creates anything for you. Stop at any point and pick it
+up where you left off, even after quitting; **I know the game — skip** puts it away. Replay it
+from **Settings → Tutorials** or from **Help**. It begins by making a new campaign, so the free
+version, which has room for one, can start it only while it has none.
+
+### Ironsworn's setting truths
+
+Ironsworn has the eleven truths from the rulebook, each with its three options and a roll if you
+would rather let the dice decide. A new Ironsworn saga begins with a **Settle your truths** step,
+which you can put off until later. Sagas already under way gain a **Truths** tab.
+
+### Sessions stay open
+
+**End Session** is gone. Every session, including one you ended in an earlier build, can be
+edited, gain scenes, and save.
+
+### Updates in the app
+
+When a new version is found, Abstractica shows it in its own window and downloads it straight
+away, with a progress bar. On macOS and Linux it installs when the download finishes; **Restart
+Now** starts the new version and **Later** leaves it for your next launch. On Windows the
+installer runs only when you choose **Restart Now**, because it closes Abstractica.
+
+### New tools in the Abstractica sandbox
+
+*Press Your Luck* rolls a pool of dice and keeps the highest. Tarot cards have reversed meanings,
+and *Read the Beat* is an oracle that draws from your campaign's tarot deck, so drawn cards stay
+drawn. The threat clock and a faction's influence can each trigger a roll on a table when they
+move.
+
+### Fixes
+
+- **Quitting saves your typing.** Quit from the menu, with ⌘Q or Ctrl+Q, or by closing the window,
+  and the last few seconds of typing are saved first. Quitting from the Dock, logging out, or
+  shutting down still doesn't, so wait for **Saved** first.
+- **The yes/no oracle answers at the right odds.** It decides Yes or No first, and an "and" only
+  sharpens that answer. In Ironsworn and Starforged a match (11, 22 … 99, or 100) is tagged
+  **Match**: an extreme result or a twist. Ironsworn reads Yes on high rolls, as its rulebook
+  does; Starforged reads Yes low.
+- **`/generator` fills in its result**, one field per line, instead of inserting an empty box.
+- **Number fields** on entity sheets have their label above, at the height of the drop-downs
+  beside them.
+- **Credits** name Ironsworn and Delve; Sundered Isles was credited but never included. The
+  licence agreement is now version 1.2.
+
+## v1.0.0-beta.1
+
+*Released 20 October 2026* · [Download](https://github.com/elsewares/abstractica-releases/releases/tag/v1.0.0-beta.1)
+
+The first build of 1.0. Everything here is meant to go out as 1.0; the `beta` says it has not yet
+been through your hands.
+
+- **Backup and restore.** **Settings → Back up data** writes one zip of your campaigns, custom
+  oracles, and custom sheets. Restoring never overwrites: it brings campaigns back alongside what
+  you have. A build refuses to open data written by a newer one.
+- **Starforged moves, finished.** Suffer moves take their own cost, harm and stress open the
+  Endure card, rerolls and follow-up rolls resolve on the block, and move chains carry on.
+- **Connections** on the Starforged sheet: form one, develop it, test it, and lose it.
+- **Legacy tracks as ledger lines**, with − and + to mark a tick by hand. Rank rewards from legacy
+  tracks reach the sheet.
+- **Progress tracks in play.** The Vows list holds vows only; fights, expeditions, and scene
+  challenges live in a strip under the scene bar.
+- **Dice.** Click dice to build a roll and edit the notation by hand, in the Dice tab and in
+  `/roll`. Matches are called out, with a twist oracle to hand.
+- **Help where you are.** Every move block has a **?**, and the first move of a kind offers a
+  short tour.
+- **Ironsworn generators** for Hazard, Location, Monster, and Threat.
+- **Hardening.** A strict content-security policy, a proper bundle identifier (settings and
+  licence move across on first launch), and licences that survive a failed re-check.
+
 ## v0.9.25
 
 *Released 24 September 2026* · [Download](https://github.com/elsewares/abstractica-releases/releases/tag/v0.9.25)
