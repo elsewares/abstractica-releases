@@ -97,10 +97,11 @@ campaigns use progress tracks (`/progress`) instead.
 Yes: **Campaign settings** (the gear next to the campaign name in the left panel) → **Oracle
 theme**. Results already in your journal keep their wording.
 
-### Can I reopen a session I ended?
+### Can I change a session I've already played?
 
-No. **End Session** makes a session read-only for good. You can still read it, and start a new
-session with **+ New**.
+Yes. Sessions never lock: open any of them from the left panel and edit it. Rolls, card draws and
+track changes you make there act on the campaign as it is now, so keeping earlier sessions
+consistent with later ones is up to you.
 
 ### Can I change the names Abstractica uses, like "Saga" or "Entry"?
 
