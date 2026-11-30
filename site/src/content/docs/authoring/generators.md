@@ -302,6 +302,9 @@ the field is skipped: it isn't in the block, and it isn't copied to the entity.
 or dice, such as `"1d3"`. With `"unique": true`, Abstractica re-rolls a value it already has, up
 to 20 times, then keeps the repeat rather than fail.
 
+In a `/generator` block the list's values are joined with commas (*Thief, Pilgrim, Smith*). In a
+text field of the entity it fills, they're joined with semicolons (*Thief; Pilgrim; Smith*).
+
 ## Filling an entity
 
 With an `entityType`, the generator appears in the Generators & Procedures tab of every campaign

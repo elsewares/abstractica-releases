@@ -17,13 +17,14 @@ from the sidebar or from the editor, and the answer lands in your text as a bloc
 | Ironsworn with Abstractica Content | 6 | 201 |
 | Starforged | 4 | 256 |
 | Starforged with Abstractica Content | 8 | 321 |
-| Abstractica | 5 | 91 |
+| Abstractica | 6 | 91 |
 
 Ironsworn's and Starforged's own oracles are **Ask the Oracle**, for yes/no questions, and
 oracles that roll two tables into one prompt: **Action and Theme** in Ironsworn; **Action +
 Theme**, **Descriptor + Focus** and **Sector Name** in Starforged. Abstractica campaigns have
-**Ask the Oracle** and the four [themed oracles](#the-themed-oracles). Any custom oracles you build
-are added to these.
+**Ask the Oracle**, the four [themed oracles](#the-themed-oracles), and
+[**Read the Beat**](#read-the-beat), which turns a tarot card. Any custom oracles you build are
+added to these.
 
 ## Ask a yes/no question
 
@@ -36,15 +37,30 @@ Type `/oracle`, pick **Ask the Oracle** from the list, and fill in the **Consult
   doesn't read it from there, so type the number in.
 - **Question** — optional. It's printed above the answer, so you can read the exchange later.
 
-Click **Consult**. The answer is **Yes** or **No**.
+Click **Consult**. The answer is **Yes** or **No**, read from a d100 against the odds you chose:
 
-In Abstractica campaigns the oracle can also give an emphatic answer, **Yes, and…** or **No,
-and…**, on the rolls at either end of the d100. With a Chaos Factor of 1 or more, a roll of
-doubles (11, 22, up to 99) adds **Random Event** to the answer: something unexpected happens as
-well.
+| Probability | Ironsworn: Yes on | Starforged and Abstractica: Yes on |
+|---|---|---|
+| **Certain** | 11–100 | 1–90 |
+| **Likely** | 26–100 | 1–75 |
+| **Even** | 51–100 | 1–50 |
+| **Unlikely** | 76–100 | 1–25 |
+| **Impossible** | 91–100 | 1–10 |
+
+Ironsworn reads a yes at the top of the d100 and Starforged at the bottom, as their rulebooks do.
+The chance of a yes is the same either way.
+
+In Ironsworn and Starforged, a roll of doubles (11, 22, up to 99) or a 100 is a **match**. The
+answer gets a gold **Match** tag: an extreme result or a twist. Hover over the tag to see that
+meaning.
+
+In Abstractica campaigns, a roll of 1–5 gives **Yes, and…** and a roll of 96–100 gives **No,
+and…**: the same answer, but emphatic. With a Chaos Factor of 1 or more, a roll of doubles adds
+**Random Event** to the answer: something unexpected happens as well.
 
 The other oracles in the `/oracle` list answer as soon as you pick them, except the themed
-oracles, which open the same form so you can set a lean and a question.
+oracles, which open the same form so you can set a lean and a question. **Read the Beat** isn't in
+the list; ask it from the Oracle tab.
 
 :::tip
 The Oracle tab asks yes/no questions at **Even** odds. To set the odds, use `/oracle`.
@@ -109,6 +125,29 @@ Abstractica Content** in **Campaign settings**. It adds the 4 themed oracles; 65
 **Chronicle**, **Spark Tables**, **Settlement** and **Themed Oracles** categories of the Tables
 tab; and the **Town** [generator](/guide/generators/). Abstractica campaigns always include it,
 with all 87 of its tables.
+
+## Read the Beat
+
+Abstractica campaigns have one more oracle in the Oracle tab: **Read the Beat**, which answers
+*What shape does this beat take?* It turns a card from a 78-card tarot deck and reads it by
+suit:
+
+| Suit | The beat turns on |
+|---|---|
+| **Major Arcana** | Something larger than the scene: a force, a reckoning, a change nobody chose |
+| **Wands** | Will and action |
+| **Cups** | Feeling: what someone wants, fears, or can't say |
+| **Swords** | Truth and conflict |
+| **Pentacles** | The material: money, work, supplies, ground |
+
+A card can come up upright or **Reversed**. The answer shows the card's meaning for the way it
+came up.
+
+The cards come from a deck in your [Decks](/guide/decks/) tab. If the campaign already has a deck
+made from the **Rider-Waite Tarot** template, the oracle draws from it. If not, Abstractica adds
+one called **The Beat Deck** the first time you ask. A drawn card goes to the deck's discard pile,
+so a beat doesn't repeat until the deck is shuffled. Every draw in the Oracle tab uses up a card,
+even one you don't embed.
 
 ## Oracles your moves suggest
 

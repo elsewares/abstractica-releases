@@ -124,6 +124,10 @@ and resetting each add a block to your text.
 segment, a yes on doubles fills two, and a no fills nothing. The block records the roll either
 way.
 
+**When a threat clock fills**, however it was filled, Abstractica rolls on the **Scene Twist**
+table and puts the result in your text after the clock's block, labelled *The threat arrives*.
+Countdowns roll nothing when they fill.
+
 ### /clock
 
 | You type | What happens |

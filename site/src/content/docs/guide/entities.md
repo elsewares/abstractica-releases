@@ -147,6 +147,14 @@ On the entity's sheet, a shared track is marked *via* your character's name. Wit
 character, the sheet says *Track a character to manage* vows or tracks. See
 [Clocks and progress tracks](/guide/clocks-and-progress-tracks/).
 
+## Factions strike back
+
+In Abstractica campaigns a **Faction** has an **Influence** score, from 0 to 10, at the top of its
+sheet. When a move or procedure takes a faction's influence down, such as
+[Press a Faction](/guide/moves-and-dice/#moves-in-abstractica-campaigns), Abstractica rolls on the
+**Complication** table and puts the result in your text, labelled *The faction strikes back*.
+Changing the number on the sheet yourself rolls nothing.
+
 ## Connections (Starforged)
 
 In Starforged, the people your character relies on are connections. They're listed in the

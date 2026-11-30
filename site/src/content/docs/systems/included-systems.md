@@ -16,11 +16,11 @@ More game systems are in development.
 
 | | Ironsworn | Starforged | Abstractica |
 |---|---|---|---|
-| Moves | 48 | 56 | 18 |
-| Oracles | 2 | 4 | 5 |
+| Moves | 48 | 56 | 20 |
+| Oracles | 2 | 4 | 6 |
 | Tables | 136 | 256 | 91 |
 | Assets | 78 | 87 | — |
-| Setting truths | — | 14 | — |
+| Setting truths | 11 | 14 | — |
 | Generators | 8 | 20 | 1 |
 | Procedures and loops | — | — | 4 procedures, 1 loop |
 | Clocks and timers | — | Tension clocks, in scene challenges | Yes |
@@ -48,6 +48,8 @@ Shawn Tomkin's game of perilous quests in the dark-fantasy Ironlands, with its e
   threats, traps, and monstrosities. The other 33 include names, characters, locations,
   settlements, foes, and plot twists.
 - **Assets:** 78: 37 paths, 17 rituals, 14 combat talents, and 10 companions.
+- **Setting truths:** 11, chosen in the **Truths** tab: Beasts, Communities, Defense, Firstborn,
+  Horrors, Iron, Leaders, Legacies, Mysticism, The Old World, and Religion.
 - **Generators:** 8: **Delve Site**, **Denizen**, **Threat**, **Trap**, **Site Danger**, and
   **Anomaly** from Delve, and **Foe** and **Location**.
 - **Character sheet:** Ironsworn's own. It can't be replaced with a custom sheet.
@@ -80,19 +82,21 @@ frontier.
 A system-neutral sandbox for whatever game you're playing, or for playing without one. It has
 Abstractica's own moves and tools, and always includes [Abstractica Content](#abstractica-content).
 
-- **Moves:** 18, in Checks, Story, Tracks, Recover, and Session. The four checks each resolve a
+- **Moves:** 20, in Checks, Story, Tracks, Recover, and Session. The five checks each resolve a
   different way: **Make a Check** with the classic action roll (an action die against two
   challenge dice), **Risk It** on 2d6, **Test Fate** with four Fate dice against a difficulty,
-  and **Beat the Odds** with a d20 against a target number.
-- **Oracles:** 5: **Ask the Oracle**, for yes-or-no questions, and the four
-  [themed oracles](#abstractica-content).
+  **Beat the Odds** with a d20 against a target number, and **Press Your Luck** with a pool of
+  d6s, keeping the highest.
+- **Oracles:** 6: **Ask the Oracle**, for yes-or-no questions; the four
+  [themed oracles](#abstractica-content); and **Read the Beat**, which turns a tarot card.
+- **Factions** whose influence, when a move takes it down, rolls a complication.
 - **Tables:** 91: Abstractica's 4 (**Complication**, **Event Focus**, **Scene Twist**, and
   **Weather**) and all 87 from Abstractica Content.
 - **Generators & Procedures:** the **Town** generator; the procedures **Explore a Site**,
   **Frame a Scene**, **Make Camp**, and **Travel Leg**; and the **Expedition** loop, which chains
   travel, a scene, and what you do about it.
-- **Clocks and timers:** threat clocks, which can ask the oracle whether they tick, and
-  countdowns you fill by hand, with 4, 6, 8, 10, or 12 segments; and timers that count down in
+- **Clocks and timers:** threat clocks, which can ask the oracle whether they tick and roll a
+  scene twist when they fill, and countdowns you fill by hand, with 4, 6, 8, 10, or 12 segments; and timers that count down in
   real minutes. They have their own **Clocks** tab, which Ironsworn and Starforged campaigns
   don't.
 - **Card decks:** 4: **Standard Playing Cards** (52 cards), **Rider-Waite Tarot** (78),
@@ -154,8 +158,8 @@ the campaign includes Abstractica Content. Results already in your journal keep 
 
 **Ironsworn** and **Ironsworn: Delve** are by Shawn Tomkin, included with his written
 permission. Their moves, assets, oracles, and tables are licensed under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); foes and anomalies under
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The game data is adapted
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); foes, anomalies, and the setting truths
+under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The game data is adapted
 from [Datasworn](https://github.com/rsek/datasworn) by rsek.
 
 **Ironsworn: Starforged** is by Shawn Tomkin, included with his written permission. Content from

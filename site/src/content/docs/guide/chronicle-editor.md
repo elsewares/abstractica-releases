@@ -161,7 +161,8 @@ status bar, at the bottom of the window, says where things stand:
 | **Save failed** | Abstractica couldn't write to your data folder. See [Troubleshooting](/help/troubleshooting/#the-status-bar-says-save-failed). |
 
 :::tip
-Before you quit, wait until the status bar says **Saved**.
+Quitting saves what you've typed first. If you quit from the Dock, log out, or shut down the
+computer instead, wait until the status bar says **Saved**.
 :::
 
 Next to it, **Words:** counts the words you've written in the session. Blocks and @mentions don't
