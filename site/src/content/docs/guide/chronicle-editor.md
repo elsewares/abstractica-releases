@@ -169,13 +169,16 @@ add to it. The other end of the status bar has **Background**, which picks the c
 background image (**System Default** is the game system's own), **Help**, and the theme button,
 which cycles through **Light Theme**, **Dark Theme**, and **System Theme**.
 
-## Ending a session
+## Going back to an earlier session
 
-**End Session**, at the top of the page, asks *End Session?* first. Confirm, and the session
-becomes read-only for good: a banner reads **Session ended** with the date and **Read-only**, and
-the text, the title, and the scenes can't be changed. You can still read it, jump between scenes,
-and expand blocks and scenes to read them; that isn't saved. Start the next session with **+ New**
-in the left panel. See the [FAQ](/help/faq/#can-i-reopen-a-session-i-ended).
+Sessions never lock. Pick any session in the left panel to open it, and edit its text, title,
+and scenes as freely as tonight's; changes save the same way. Start the next session with
+**+ New** in the left panel.
+
+Anything you do in an earlier session — a roll, a card draw, a clock tick, marked progress —
+acts on the campaign as it is now, not as it was when you played that session. Keeping earlier
+sessions consistent with later ones is up to you. See the
+[FAQ](/help/faq/#can-i-change-a-session-ive-already-played).
 
 ## Taking a session elsewhere
 
