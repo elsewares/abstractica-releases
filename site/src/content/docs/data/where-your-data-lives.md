@@ -60,7 +60,7 @@ open its `campaign.json` and look at `name`.
 
 | In a campaign folder | What it holds |
 |---|---|
-| `campaign.json` | The campaign's name, description, and game system; its settings (oracle theme, Abstractica Content, move rolls, dice sounds, background); its Starforged truths; and its own copy of a custom character sheet, if it uses one. |
+| `campaign.json` | The campaign's name, description, and game system; its settings (oracle theme, Abstractica Content, move rolls, dice sounds, background); its setting truths (Ironsworn and Starforged); and its own copy of a custom character sheet, if it uses one. |
 | `sessions/` | One file per session: its title, number, dates, and the whole text, with every oracle, move, and dice block in it. |
 | `entities/` | One file per entity: your character, and every person, place, and thing you've recorded. A character's assets and progress tracks are stored with it. |
 | `clocks/` | One file per clock or timer: Abstractica's clocks and timers, and the tension clocks of Starforged's scene challenges. |
@@ -82,7 +82,7 @@ file format is in [Custom oracles](/authoring/custom-oracles/#the-custom-oracle-
 
 | File or folder | What it's for |
 |---|---|
-| `config.json` | Your preferences: light, dark, or system theme; **Animated dice**; **Oracle gloss**; **Dice sounds** and **Dice volume**; which guided tours you've finished; and your recent campaigns. |
+| `config.json` | Your preferences: light, dark, or system theme; **Animated dice**; **Oracle gloss**; **Dice sounds** and **Dice volume**; which guided tours you've finished and how far you are in the guided tutorial; and your recent campaigns. |
 | `abstractica.json` | Records which version of the data format this folder is in. See [Data versions](#data-versions). |
 | `game-systems/` | Abstractica's working copy of the built-in game systems and Abstractica Content. It's refreshed from the app every time Abstractica starts, so changes you make to those copies don't last. Content packs you write yourself go here too; see [Your own content pack](/authoring/overview/#your-own-content-pack). |
 | `marketplace/` | Empty. Abstractica creates it and doesn't use it yet. |
@@ -163,7 +163,7 @@ You can edit these files, but Abstractica isn't built around it. Before you chan
 
 Changes that are safe:
 
-- **Deleting `config.json`** resets your preferences and guided tours. Abstractica creates a new
+- **Deleting `config.json`** resets your preferences, guided tours, and tutorial progress. Abstractica creates a new
   one at the next start. Your campaigns aren't touched.
 - **Changing a campaign's `name` or `description`** in its `campaign.json`. Abstractica has no
   way to rename a campaign yet, so this is how to tidy up a name such as *My Saga (imported)*.

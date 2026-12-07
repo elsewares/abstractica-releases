@@ -16,7 +16,8 @@ Abstractica doesn't back up on a schedule, and it never uploads anything. Keep y
 somewhere other than the computer they came from: an external drive, or a cloud storage folder.
 
 :::tip
-Make a backup before you install an update.
+When **Update Ready** appears, make a backup before you restart into the new version. An update
+can change the format of your data the first time the new version opens it.
 :::
 
 ## Making a backup
@@ -108,7 +109,7 @@ everything in a backup file, plus your preferences.
 
 To make one:
 
-1. Wait until the status bar says **Saved**, then quit Abstractica.
+1. Quit Abstractica from its menu or with ⌘Q or Ctrl+Q; it saves what you've typed first.
 2. Copy the whole `.abstractica` folder, or the folder you chose in **Settings** →
    **Abstractica Data Directory**, somewhere safe.
 

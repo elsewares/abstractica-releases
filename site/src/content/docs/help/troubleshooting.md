@@ -47,6 +47,11 @@ Or install the `.deb` or `.rpm` instead.
 Abstractica couldn't reach the update server. Check your internet connection and try
 **Check for Updates…** again. Abstractica keeps working in the meantime.
 
+### The update window won't close
+
+While **Downloading Abstractica** shows, the window can't be closed: wait for the download to
+finish. If no data arrives for 60 seconds, Abstractica gives up and shows **Update Failed**.
+
 ### "Update Failed"
 
 The download or install didn't finish. Try again later, or download the latest installer from the
@@ -70,12 +75,11 @@ These appear in red under the key field in **Settings** → **License**.
 
 | Message | What to do |
 |---|---|
-| *Enter a license key.* | Paste your key into the field before clicking **Activate**. |
 | *License key not found.* | Check the key against your purchase email or the [Polar customer portal](https://polar.sh/elsewares/portal). Copy and paste rather than typing it. |
 | *Device limit reached. Deactivate another device in your Polar account.* | Your key is active on 2 computers already. Click **Deactivate on this device** on one of them, or release one from the [Polar customer portal](https://polar.sh/elsewares/portal). |
 | *Could not reach the licensing service. Check your connection.* | You're offline, or something is blocking the connection. Activation needs the internet; try again once you're connected. |
 | *Could not verify the license. Try again shortly.* | The licensing service had a problem. Wait a few minutes and try again. |
-| *The licensing service answered …* or *…sent an unreadable answer…* | Same as above: a temporary problem on the service's side. |
+| *The licensing service answered …*, *…sent an unreadable answer…*, or *…sent an unexpected answer…* | Same as above: a temporary problem on the service's side. |
 | *The license could not be verified on this device.* | Click **Activate** again. If it keeps happening, email **hello@elsewares.io**. |
 | *This license key is no longer active.* | The key was revoked or refunded. Email **hello@elsewares.io** if that's unexpected. |
 | *Activation failed (…)* | Something unexpected. Try again; if it persists, email **hello@elsewares.io** with the number in brackets. |
@@ -89,8 +93,8 @@ for up to 14 more days. Go online and restart Abstractica. See
 ### My license disappeared
 
 If Abstractica went more than 44 days without checking in, this computer is treated as free
-until it can check again. Your key is kept: go online, open **Settings** → **License**, and
-click **Reactivate**.
+until it can check again. Your key is kept: go online and restart Abstractica, which checks again
+at startup, or open **Settings** → **License** and click **Reactivate**.
 
 ## Campaigns and saving
 
@@ -115,11 +119,44 @@ Usually a permissions problem with the data folder. Check that your user account
   isn't currently available are hidden from the list. Their files are still in `campaigns/` in
   your data folder.
 
+### "This data is from a newer Abstractica"
+
+Your data folder was last written by a newer version of Abstractica than the one you're running,
+for example on another computer that shares the folder. Abstractica hasn't changed anything.
+[Update Abstractica](/getting-started/install/#updates), or click **Choose a different data
+folder…**. **Quit** closes the app.
+
+### "Abstractica cannot read its data version"
+
+The screen names a file, `abstractica.json` in your data folder, that records which version of
+the data format the folder is in. It's damaged or has been edited. Abstractica hasn't changed
+anything. Put that file back from a copy of your data folder, or click **Choose a different data
+folder…**.
+
+### "An earlier update did not finish"
+
+An update to Abstractica was changing the format of your data when it was interrupted, and the
+safety copy it made first is missing or incomplete. Before anything else, copy your whole data
+folder somewhere safe. Then follow the steps on the screen: it names a file to delete so the
+update can run again, and the safety copy to put back instead if you still have it.
+
+### A campaign is marked "Saved by a newer version of Abstractica"
+
+The campaign was last saved by a newer version, or the data version recorded in its
+`campaign.json` can't be read. It stays in your list but can't be opened, and Abstractica leaves its files as
+they are. Update Abstractica to open it.
+
+These four come up most often when a data folder is shared through Dropbox or iCloud Drive
+between computers running different versions. Keep every computer on the same version. See
+[Data versions](/data/where-your-data-lives/#data-versions).
+
 ### Two computers, one data folder
 
 If your data folder is in Dropbox, iCloud Drive, or similar, only open Abstractica on one
 computer at a time, and let the sync finish before you switch. Two copies writing to the same
-files will overwrite each other's changes.
+files will overwrite each other's changes. Keep both computers on the same version of
+Abstractica, too: a newer version may update the data format, and the older one then refuses to
+open it.
 
 ## Resetting preferences
 

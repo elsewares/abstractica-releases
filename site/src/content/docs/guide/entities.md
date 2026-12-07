@@ -147,6 +147,14 @@ On the entity's sheet, a shared track is marked *via* your character's name. Wit
 character, the sheet says *Track a character to manage* vows or tracks. See
 [Clocks and progress tracks](/guide/clocks-and-progress-tracks/).
 
+## Factions strike back
+
+In Abstractica campaigns a **Faction** has an **Influence** score, from 0 to 10, at the top of its
+sheet. When a move or procedure takes a faction's influence down, such as
+[Press a Faction](/guide/moves-and-dice/#moves-in-abstractica-campaigns), Abstractica rolls on the
+**Complication** table and puts the result in your text, labelled *The faction strikes back*.
+Changing the number on the sheet yourself rolls nothing.
+
 ## Connections (Starforged)
 
 In Starforged, the people your character relies on are connections. They're listed in the
@@ -167,6 +175,11 @@ connection shows its name, its rank, its role and the bonus its aid gives (*Aid 
 **Edit** sets **Who** the connection is: one of your **Character** entities, **No one yet**, or
 **New character…**, which creates one. **Forsake** asks first and can't be undone. Forsaken
 connections move under **Lost** at the bottom of the section.
+
+If you choose **Prove your loyalty** on Test Your Relationship, the connection shows
+**Suspended**: it gives no aid, and isn't offered when you ask for help, until you fulfil the
+iron vow the move has you swear. Fulfilling the vow lifts the suspension; giving it up forsakes
+the connection.
 
 Ironsworn keeps bonds on your character's sheet rather than as a list of people. Abstractica has
 **Bond** tracks you add like any other track.

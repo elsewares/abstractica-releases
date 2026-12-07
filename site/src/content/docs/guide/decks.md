@@ -24,8 +24,9 @@ campaign from a template, and that deck keeps its own order and its own discard 
 | **Major Arcana** | 22 | The Fool (0) to The World (21). |
 | **Minor Arcana** | 56 | Ace, 2 to 10, Page, Knight, Queen, and King in Wands, Cups, Swords, and Pentacles. |
 
-Every tarot card carries a one-line meaning, which you see when you draw it. Cards are always
-drawn upright; there are no reversed meanings.
+Every tarot card carries a one-line meaning, which you see when you draw it. Cards you draw from
+the **Decks** tab or with `/deck` always come up upright. Tarot cards also have reversed
+meanings, which only the [Read the Beat](/guide/oracles-and-tables/#read-the-beat) oracle uses.
 
 ## Adding a deck to your campaign
 
@@ -41,6 +42,10 @@ you tell them apart when you draw.
 
 Decks belong to the campaign, not the session: a deck carries its draws from one session to the
 next.
+
+The **Read the Beat** oracle draws from your campaign's first **Rider-Waite Tarot** deck. If there
+isn't one, Abstractica adds one called **The Beat Deck** the first time you ask the oracle. Cards
+you draw from that deck yourself are ones the oracle can't turn until the deck is shuffled.
 
 ## Drawing
 

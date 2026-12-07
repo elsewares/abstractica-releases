@@ -15,7 +15,7 @@ themselves: for Ironsworn and Starforged, those are in Shawn Tomkin's rulebooks 
 |---|---|
 | Ironsworn | 48, including Delve's |
 | Starforged | 56 |
-| Abstractica | 18 |
+| Abstractica | 20 |
 
 ## Make a move from the Moves tab
 
@@ -93,6 +93,12 @@ What a move block can offer once it's rolled:
 - **Ask.** Oracles that suit the move, one click each. See
   [Oracles your moves suggest](/guide/oracles-and-tables/#oracles-your-moves-suggest).
 - **Roll.** Tables the move tells you to roll on, one click each.
+- **Reroll dice.** On a move whose text grants a reroll, such as Forge a Bond, the block offers
+  one, with the rule's wording beside it. It works once per block.
+- **Mark your failure.** *Ironsworn.* On a miss, if your character has the Delve **Failures**
+  track, this marks it: 1 tick, or 2 after a progress roll. It works once per block.
+- **Don't resist.** *Starforged.* Suffer moves such as Endure Harm and Endure Stress offer it
+  beside the roll: you take the cost as it stands and skip the roll.
 - **?** (*How this block works*) walks you through the block.
 
 Progress moves, such as Fulfill Your Vow, roll your progress against the challenge dice. See
@@ -115,11 +121,11 @@ chronicle**, and the form's reads **Add move**.
 
 ## Moves in Abstractica campaigns
 
-Abstractica's 18 moves are grouped as **Checks**, **Story**, **Tracks**, **Recover** and
+Abstractica's 20 moves are grouped as **Checks**, **Story**, **Tracks**, **Recover** and
 **Session**. On the default character sheet your stats are **Force**, **Finesse**, **Focus**,
 **Flair** and **Guile**.
 
-Each of the four checks rolls a different way, so you can use the dice that suit your game:
+Each of the five checks rolls a different way, so you can use the dice that suit your game:
 
 | Move | Roll | Strong hit | Weak hit |
 |---|---|---|---|
@@ -127,13 +133,20 @@ Each of the four checks rolls a different way, so you can use the dice that suit
 | **Risk It** | 2d6 + stat + adds | 10 or more | 7 to 9 |
 | **Test Fate** | 4dF + stat + adds against a **Difficulty** | Beat it | Tie it |
 | **Beat the Odds** | d20 + stat + adds against a **DC** | Meet it | Miss by 3 or less |
+| **Press Your Luck** | One d6 for each point of the stat, keep the highest | 5 or 6 | 3 or 4 |
 
 Anything else is a miss. Test Fate's **Difficulty** starts at Fair (+2), and Beat the Odds' **DC**
 at 12; set either with its stepper before you roll. On Beat the Odds a natural 20 always succeeds
-and a natural 1 always fails.
+and a natural 1 always fails. On Press Your Luck, adds give or take dice, and you always roll at
+least one.
 
-Set a Goal, Form a Bond and Begin a Journey roll 2d6 like Risk It. Abstractica campaigns have no
-momentum and no **Move rolls** setting: moves always roll when you choose them.
+Set a Goal, Form a Bond and Begin a Journey roll 2d6 like Risk It. **Press a Faction**, a Story
+move, doesn't roll: when a blow against a faction lands, choose **Shake them** (−1 influence) or
+**Break their hold** (−2) and pick the faction. Losing influence makes the faction strike back; see
+[Factions](/guide/entities/#factions-strike-back).
+
+Abstractica campaigns have no momentum and no **Move rolls** setting: moves always roll when you
+choose them.
 
 ## The Dice tab and /roll
 

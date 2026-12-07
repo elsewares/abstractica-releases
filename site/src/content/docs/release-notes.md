@@ -41,6 +41,8 @@ When a new version is found, Abstractica shows it in its own window and download
 away, with a progress bar. On macOS and Linux it installs when the download finishes; **Restart
 Now** starts the new version and **Later** leaves it for your next launch. On Windows the
 installer runs only when you choose **Restart Now**, because it closes Abstractica.
+**Check for Updates…** uses the same window. Updating from beta 1 to beta 2 still shows beta 1's
+plain system dialog; the new window appears from beta 2 onward.
 
 ### New tools in the Abstractica sandbox
 
@@ -71,7 +73,7 @@ move.
 The first build of 1.0. Everything here is meant to go out as 1.0; the `beta` says it has not yet
 been through your hands.
 
-- **Backup and restore.** **Settings → Back up data** writes one zip of your campaigns, custom
+- **Backup and restore.** **Back up your data**, in **Settings**, writes one zip of your campaigns, custom
   oracles, and custom sheets. Restoring never overwrites: it brings campaigns back alongside what
   you have. A build refuses to open data written by a newer one.
 - **Starforged moves, finished.** Suffer moves take their own cost, harm and stress open the

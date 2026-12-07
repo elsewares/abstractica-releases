@@ -31,9 +31,12 @@ with the procedure's name, with every step listed.
   dimmed.
 - A step whose condition doesn't hold is skipped and struck through. Hover over it to see why,
   such as *Skipped: room.yes is not true*.
-- **Reroll**, beside a result, runs that step again. Every step after it is undone, with any
-  changes it made to your character, and waits to be run again.
-- **Reset**, at the bottom of the block, undoes the whole run and starts it over.
+- **Reroll**, beside a result, runs that step again. Every step after it is cleared and waits to
+  be run again, and the changes those steps made to your character are reverted.
+- **Reset**, at the bottom of the block, clears the whole run, reverts its changes to your
+  character, and starts it over.
+- Neither removes what a step created: a `clock`, `progress`, or `entity` step's clock, track, or
+  entity, or the cards a `deck` step drew. Running the step again creates another one.
 - A step that can't run shows the reason in red, and the run moves on to the next step.
 
 ## A complete example
@@ -123,8 +126,8 @@ line such as *The Tinker has taken the seat nearest the fire. What do they want 
 | `category` | No | Groups procedures in the tab. `/procedure` shows it beside the name. |
 | `steps` | Yes | The steps, in order. |
 
-Abstractica's own files also carry `description`, `icon`, and `source`. This version doesn't
-show them, so you can leave them out.
+You can also give `description`, `icon`, and `source`; Abstractica's own procedures carry an
+`icon`. This version doesn't show any of the three, so you can leave them out.
 
 ## Steps
 
@@ -162,11 +165,12 @@ Steps in Abstractica's own files may also carry `hint`, which this version doesn
 For a yes/no oracle, `probability` sets the odds: `certain`, `likely`, `even`, `unlikely`, or
 `impossible`. Without it, the odds are `even`. The yes/no oracle is `oracle-fate` in Ironsworn,
 `oracle-starforged-fate` in Starforged, and `oracle-abstractica-yes-no` in Abstractica. The
-answer is *Yes*, *No*, *Yes, and...*, or *No, and...*, and `yes` is `true` for both kinds of
-yes.
+answer is *Yes* or *No*; Abstractica's oracle can also answer *Yes, and...* or *No, and...*.
+`yes` is `true` for both kinds of yes.
 
 The themed oracles take `"lean": "favourable"` or `"lean": "unfavourable"`, as in
-[generators](/authoring/generators/#oracle). A procedure can't use custom oracles.
+[generators](/authoring/generators/#oracle). A procedure can't use custom oracles, or an oracle
+that draws cards, such as *Read the Beat*: the step shows an error.
 
 ### choice
 
@@ -350,6 +354,21 @@ A procedure is left out when:
 A loop is left out when its `id` doesn't start with `loop-`, its `name` is empty, it has no
 nodes, its `start` isn't a node, a node's `next` names a node that isn't there, or a node's
 procedure isn't loaded, including one left out by the rules above.
+
+:::danger[Mistakes that stop the whole campaign loading]
+A few mistakes aren't left out quietly: they stop Abstractica loading the game system of every
+campaign that has the pack turned on. Such a campaign opens with the message *This game system could not be loaded — setup is
+unavailable.*, and its moves, oracles, and tables are missing too. These are:
+
+- A `clock` step with no `clockName`.
+- A `progress` step with no `trackName`.
+- A `dice` step with no `expression`.
+- A step that is `null` instead of an object, such as a stray `null,` in `steps`.
+- A loop node whose `next` is an object with no `choose` list, such as `"next": {}`.
+
+If you see that message after changing a pack, undo your last change, or fix the file, then go
+back to the campaign list and open the campaign again.
+:::
 
 These load, but don't do what you meant:
 

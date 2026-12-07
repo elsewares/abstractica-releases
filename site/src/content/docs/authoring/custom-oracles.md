@@ -169,12 +169,13 @@ using that table gives no answer at all.
 ### Rolling on another table
 
 When the Tables tab or `/table` lands on a row with a `subtableId`, Abstractica also rolls that
-table once and shows its result under **Subtable Results:**, with the table's name. Rolling
-*Wayside Want* might give *To deliver a letter*, then *Wayside Letter: A warning, unsigned*.
+table once and shows its result with the table's name: under **Subtable Results:** in the Tables
+tab, and after **→** in the block in your text. Rolling *Wayside Want* might give *To deliver a
+letter*, then *→ Wayside Letter: A warning, unsigned*.
 
 Only that one extra roll is shown, so a subtable's own `subtableId` rows don't add a third.
-Custom oracles, generators, and procedures use the row's `value` alone and don't roll its
-subtable.
+Custom oracles, generators, and procedures use the row's `value` alone. Generators and
+procedures do roll the subtable, but nothing uses its result.
 
 ### Tables in Ironsworn and Starforged
 
@@ -196,6 +197,9 @@ Starforged.
 - In `/table`: start typing the table's name.
 - In the custom oracle builder's table lists.
 - In your generators and procedures, by id.
+- In the [Table Viewer](/guide/oracles-and-tables/#the-table-viewer) (⌘T or Ctrl+T), which
+  lists every row of every table with its range. It's a quick way to check your rows read as you
+  meant, and that every number on the dice lands on one.
 
 If a table doesn't appear, see
 [When something doesn't appear](/authoring/overview/#when-something-doesnt-appear).

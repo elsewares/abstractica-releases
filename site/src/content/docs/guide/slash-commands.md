@@ -30,7 +30,19 @@ Commands work in one of two ways.
 and the menu turns into a list of what the command can use: oracles, tables, moves, your decks.
 Type part of a name to narrow it; a second line on each row gives its category, rank, or type.
 Choose a row and the command runs on it, or opens its form with that row already picked.
-*No matches* means nothing in the list contains what you typed.
+
+*No matches* means nothing in the list contains what you typed. Press **Enter** there and the
+command runs with your text as it is:
+
+- **`/oracle`** reads the first word as the oracle, the second as the probability, and the rest as
+  your question. `/oracle ask likely Is the gate guarded?` asks **Ask the Oracle** at **Likely**
+  and answers at once. The probabilities are `certain`, `likely`, `even`, `unlikely`, and
+  `impossible`. Leave the probability off and the **Consult Oracle** form opens with the oracle
+  picked. A themed oracle always opens the form, because that's where its **Lean** is.
+- **`/table`**, **`/move`**, **`/progress`**, **`/entity`**, and **`/deck`** open their forms,
+  with nothing picked.
+- **`/generator`**, **`/procedure`**, and **`/loop`** have no form: see
+  [Generators, procedures, and loops](#generators-procedures-and-loops).
 
 Clicking `/oracle`, `/table`, `/move`, `/progress`, `/entity`, or `/deck` with the mouse skips
 the list and opens the command's form, with nothing picked yet.
@@ -78,7 +90,7 @@ doesn't split the scene you're in. See
 **From the list:** your entities, each with its type. Choose one to insert a mention of it, such
 as **@Kira Vance**. Resolved encounters aren't listed.
 
-**Clicked:** opens **Select or Create Entity**:
+**Clicked**, or **Enter** on *No matches*: opens **Select or Create Entity**:
 
 - **Select Existing** lists your entities. Pick one and click **Insert Mention**.
 - **Create New** asks for a **Type** and a **Name**. **Create & Insert** creates the entity and
@@ -178,13 +190,16 @@ Adds an asset card to your tracked character's sheet. Nothing is inserted in you
 **From the list:** the system's asset cards, each with its type, such as **Path** or
 **Companion**. Choose one to add it.
 
-Without a tracked character, Abstractica says *Track a character first to add assets*. Clicked
-without choosing an asset, it says *Pick an asset from the dropdown*. Abstractica campaigns have
-no asset cards; there it says *No assets defined for this game system*.
+Without a tracked character, Abstractica says *Track a character first to add assets*, in every
+system. Clicked without choosing an asset, it says *Pick an asset from the dropdown*. Abstractica
+campaigns have no asset cards: once you're tracking a character there, it says *No assets defined
+for this game system*.
 
 ## Generators, procedures, and loops
 
 These three have no form of their own: choose them with **Enter** and pick from the list.
+Clicking one in the menu, or pressing **Enter** on *No matches*, inserts a block that says *No form
+available* with an **OK** button; click **OK** to remove it.
 
 - **`/generator`** (also `/gen`) rolls the generator you pick and puts its results in your text as
   a block, one line per field. It doesn't create an entity; to make one from a generator, see
@@ -248,8 +263,8 @@ letter of the entity's type and its name.
 
 - Keep typing to narrow the list. It matches any part of a name or of an alias.
 - **↑** and **↓** move, **Enter** chooses, **Esc** closes.
-- *No entities found* means nothing matches. `@` can't create an entity: use `/entity` and
-  **Create New**.
+- *No entities found* means nothing matches. `@` can't create an entity: use `/entity`, press
+  **Enter** on *No matches* or click it, and choose **Create New**.
 
 The mention goes into your text as **@Name**. Click it to open the entity's sheet. See
 [Entities](/guide/entities/#mentioning-entities-in-your-text).
@@ -259,7 +274,7 @@ The mention goes into your text as **@Name**. Click it to open the entity's shee
 | Key | In the `/` menu | In the `@` menu |
 |---|---|---|
 | **↑** **↓** | Move through the menu | Move through the list |
-| **Enter** | Choose; for a list command, open its list | Choose |
+| **Enter** | Choose; for a list command, open its list; on *No matches*, run the command with what you typed | Choose |
 | **Tab** | Same as **Enter** | |
 | **Esc** | Close | Close |
 | **Backspace** past the `/` or `@` | Close | Close |

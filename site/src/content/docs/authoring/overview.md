@@ -137,15 +137,20 @@ effect. Read them to find ids (see [Ids](#ids)), but don't edit them.
 }
 ```
 
-| Field | What it does |
-|---|---|
-| `slug` | The pack's id. It must match the folder name exactly. Choose one no other pack uses. |
-| `type` | Always `"content-pack"`. |
-| `name` | Shown in **Campaign settings** as **Include Wayside**, and in the message when you turn the pack on or off. |
-| `description` | Shown under the name in **Campaign settings**. |
-| `compatibleSystems` | Which campaigns can turn the pack on: `"ironsworn"`, `"starforged"`, `"abstractica-sandbox"` for Abstractica campaigns, or `"*"` for every system. |
-| `features` | The files to load, by kind: `tables`, `generators`, `procedures`, `loops`. Each name is relative to the folder of that kind: `traveller-table.json` means `tables/traveller-table.json`. |
-| `version`, `author` | For your own records. Abstractica doesn't use them. |
+| Field | Required | What it does |
+|---|---|---|
+| `slug` | Yes | The pack's id. It must match the folder name exactly. Choose one no other pack uses. |
+| `type` | Yes | Always `"content-pack"`. |
+| `name` | Yes | Shown in **Campaign settings** as **Include Wayside**, and in the message when you turn the pack on or off. |
+| `compatibleSystems` | Yes | Which campaigns can turn the pack on: `"ironsworn"`, `"starforged"`, `"abstractica-sandbox"` for Abstractica campaigns, or `"*"` for every system. Always give it, even as `["*"]`. |
+| `features` | Yes | The files to load, by kind: `tables`, `generators`, `procedures`, `loops`. Each name is relative to the folder of that kind: `traveller-table.json` means `tables/traveller-table.json`. |
+| `description` | No | Shown under the name in **Campaign settings**. |
+| `version`, `author` | No | For your own records. Abstractica doesn't use them. |
+
+:::caution
+Leaving out `compatibleSystems` can stop the **Content** section of **Campaign settings** from
+listing any pack, Abstractica Content included, not only yours.
+:::
 
 A file that isn't listed in `features` doesn't load, even if it's in the folder.
 
@@ -167,8 +172,8 @@ after you save a file, go back to the campaign list and open the campaign again.
 needs a line in `features` before it loads.
 
 If you delete or rename the pack's folder, campaigns that use it open without it. Results
-already in your journal stay: a procedure block keeps the steps it resolved, but its buttons
-disappear.
+already in your journal stay: a procedure block keeps the steps it resolved. Its buttons are
+still there but do nothing, and its steps are labelled with their `id` instead of their `label`.
 
 ### Ids
 
@@ -191,13 +196,20 @@ Abstractica loads what it can and leaves out the rest, without a message:
 
 - A file that isn't valid JSON is skipped. JSON allows no comments and no trailing commas, and
   every key and text value needs double quotes.
-- A generator, procedure, or loop that breaks a rule is left out. The most common cause is an id
+- A generator, procedure, or loop that breaks most rules is left out. The most common cause is an id
   that isn't loaded in this campaign, such as a table from Abstractica Content in a campaign
   that doesn't include it. The rules are on [Writing generators](/authoring/generators/#rules-abstractica-checks)
   and [Writing procedures](/authoring/procedures/#rules-abstractica-checks).
-- If the pack isn't listed in **Campaign settings**, check that `slug` matches the folder name,
-  `type` is `"content-pack"`, and `compatibleSystems` names this campaign's system. Then go back
-  to the campaign list so Abstractica looks again.
+- If the pack isn't listed in **Campaign settings**, check that `type` is `"content-pack"` and
+  `compatibleSystems` names this campaign's system. Then go back to the campaign list so
+  Abstractica looks again.
+- If the pack is listed, and turning it on says *Wayside added*, but none of its content
+  appears, check that `slug` matches the folder name exactly, capitals included. A pack whose
+  `slug` doesn't match is listed but loads nothing.
+
+A few mistakes in a procedure or loop stop the campaign's whole game system loading instead: the
+campaign opens with *This game system could not be loaded — setup is unavailable.* See
+[Mistakes that stop the whole campaign loading](/authoring/procedures/#rules-abstractica-checks).
 
 Use a text editor that checks JSON as you type, and add one thing at a time, so that when
 something goes missing you know which change did it.

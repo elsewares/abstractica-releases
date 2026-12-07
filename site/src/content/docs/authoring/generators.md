@@ -197,8 +197,8 @@ Each field's `source` has a `kind`:
 
 ### table
 
-Rolls the table the way the Tables tab does and gives the row's `value`. A row's `subtableId`
-isn't rolled.
+Rolls the table the way the Tables tab does and gives the row's `value`. If the row has a
+`subtableId`, that table is rolled too, but its result isn't used.
 
 ### oracle
 
@@ -207,7 +207,8 @@ oracles, *Fate* (`oracle-tapestry-fate`), *Story* (`oracle-tapestry-story`), *Th
 (`oracle-tapestry-world`), and *The Unseen* (`oracle-tapestry-unseen`), answer in the campaign's
 oracle theme; add `"lean": "favourable"` or `"lean": "unfavourable"` to tilt the answer.
 
-A generator can't use custom oracles.
+A generator can't use custom oracles, or an oracle that draws cards, such as Abstractica's
+*Read the Beat*: the generator stops at that field.
 
 ### dice
 
@@ -302,6 +303,9 @@ the field is skipped: it isn't in the block, and it isn't copied to the entity.
 or dice, such as `"1d3"`. With `"unique": true`, Abstractica re-rolls a value it already has, up
 to 20 times, then keeps the repeat rather than fail.
 
+In a `/generator` block the list's values are joined with commas (*Thief, Pilgrim, Smith*). In a
+text field of the entity it fills, they're joined with semicolons (*Thief; Pilgrim; Smith*).
+
 ## Filling an entity
 
 With an `entityType`, the generator appears in the Generators & Procedures tab of every campaign
@@ -348,6 +352,10 @@ the tab and from `/generator`, and nothing tells you why.
 - Dice in a `dice` source, a `count`, a `{{dice:…}}`, or a compute `dice` aren't valid notation,
   or a `count` number isn't a whole number of 1 or more.
 - An `add`, `subtract`, or `multiply` has no terms, or a `clamp` has a `min` above its `max`.
+- A `lean` isn't `favourable` or `unfavourable`.
+- A `pick` has no `cases`, or an `entry` has no `key`.
+- A `const` has a `value` that isn't a number.
+- A `dice` source has no `expression`.
 
 These load, but don't do what you meant:
 
