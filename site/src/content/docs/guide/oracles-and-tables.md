@@ -60,7 +60,8 @@ and…**: the same answer, but emphatic. With a Chaos Factor of 1 or more, a rol
 
 The other oracles in the `/oracle` list answer as soon as you pick them, except the themed
 oracles, which open the same form so you can set a lean and a question. **Read the Beat** isn't in
-the list; ask it from the Oracle tab.
+the list: ask it from the Oracle tab, or type `/oracle Read the Beat` and press **Enter** at
+*No matches*.
 
 :::tip
 The Oracle tab asks yes/no questions at **Even** odds. To set the odds, use `/oracle`.
