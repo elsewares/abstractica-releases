@@ -81,11 +81,13 @@ Install from a terminal in the folder you downloaded to.
 sudo apt install ./Abstractica_<version>_amd64.deb
 ```
 
-**Fedora or openSUSE (`.rpm`):**
+**Fedora (`.rpm`):**
 
 ```bash
 sudo dnf install ./Abstractica-<version>-1.x86_64.rpm
 ```
+
+On openSUSE, use `sudo zypper install` with the same file.
 
 **AppImage** — no installation; make it executable and run it:
 
@@ -101,22 +103,30 @@ On arm64, use the `arm64` or `aarch64` file names from the table above.
 
 ## Updates
 
-Each time Abstractica starts, it checks for a new version. If there is one, it asks first:
-**Update Available** names the new version and the one you have, with **Install Update** and
-**Later**. After installing, it offers to restart. On Windows, the installer closes
-Abstractica itself while it runs.
+Each time Abstractica starts, it checks for a new version. If there is one, it downloads it
+straight away. A window named **Downloading Abstractica** with the new version number shows the
+version you have and a progress bar. You can't close it while the download runs. Abstractica
+saves anything you were typing before the download starts.
 
-You can't turn the check off, but nothing installs until you choose **Install Update**.
+When the download finishes, **Update Ready** offers **Restart Now** and **Later**:
+
+- **macOS and AppImage:** the update is already installed when the window appears. **Restart Now**
+  opens the new version; with **Later**, you get it the next time you open Abstractica.
+- **Windows:** the update installs only when you choose **Restart Now**, because the installer
+  closes Abstractica while it runs. With **Later**, nothing installs, and Abstractica downloads
+  the update again the next time it starts.
+
+You can't turn the check off.
 
 To check by hand:
 
 - **macOS:** Abstractica menu → **Check for Updates…**
 - **Windows and Linux:** **Help** → **Check for Updates…**
-- **Anywhere:** open Abstractica Help (the **Help** button in the status bar) and choose **Check for Updates…** at the bottom.
+- **Anywhere:** open Abstractica Help (**Help** → **Abstractica Help**, ⇧⌘/ on macOS or F1 on Windows and Linux) and choose **Check for Updates…** at the bottom.
 
 :::note[Linux .deb and .rpm installs]
-A package installed through `apt` or `dnf` can't update itself. When a new version is out,
-Abstractica tells you and offers to open the downloads page; install the new package the same
+A package installed through `apt`, `dnf` or `zypper` can't update itself. When a new version is out,
+**Update Available** tells you, and **Open Downloads** opens the releases page; install the new package the same
 way you installed the first one. AppImages update themselves.
 :::
 
@@ -147,7 +157,8 @@ Open **Settings** → **Apps** → **Installed apps**, find **Abstractica**, and
 
 ```bash
 sudo apt remove abstractica    # Debian or Ubuntu
-sudo dnf remove abstractica    # Fedora or openSUSE
+sudo dnf remove abstractica    # Fedora
+sudo zypper remove abstractica # openSUSE
 ```
 
 For an AppImage, delete the file.

@@ -99,7 +99,7 @@ on. Clicking the empty space under the block does the same.
 ### The scene strip
 
 The strip under the toolbar shows the scene you're in and where it sits, such as *3/5*. Click
-**Scene** at its left to open it: every scene appears as a chip, with its block count. Click a chip
+**Scene** at its left to open it: every scene appears as a chip, with its block count if it has any blocks. Click a chip
 to jump to that scene; a collapsed scene opens as you arrive. **+** adds a scene at the end of
 the session.
 
@@ -145,7 +145,9 @@ Copy, cut, and paste work as usual, from the keyboard or the **Edit** menu.
   buttons, and its header carries a **Copy** tag. You can still expand and collapse it.
 - **Unfinished forms** are left out of a paste.
 - **Into another app**, your text arrives as plain text and each block becomes one line in square
-  brackets, such as `[Dice: 2d6+1 = 9]` or `[Deck: Rider-Waite Tarot — The Tower]`.
+  brackets, such as `[Dice: 2d6+1 = 9]` or `[Deck: Rider-Waite Tarot — The Tower]`. @mentions
+  are dropped: "I met @Kira at the gate" arrives with "Kira" missing. Check names after you
+  paste.
 
 ## Saving
 

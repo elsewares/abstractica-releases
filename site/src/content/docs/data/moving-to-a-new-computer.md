@@ -32,8 +32,8 @@ See [Where your data lives](/data/where-your-data-lives/#the-app-settings-folder
   [Data versions](/data/where-your-data-lives/#data-versions). The
   [releases page](https://github.com/elsewares/abstractica-releases/releases/latest) always has
   the latest version.
-- **Let the old computer finish saving.** Before you back up or quit, wait until the status bar
-  says **Saved**.
+- **Let the old computer finish saving.** Before you make a backup file, wait until the status
+  bar says **Saved**. Quitting Abstractica saves what you've typed first.
 - **Versions 0.9.25 and earlier have no backup command.** Update the old computer first, or copy
   the data folder instead.
 

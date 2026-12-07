@@ -176,6 +176,11 @@ connection shows its name, its rank, its role and the bonus its aid gives (*Aid 
 **New character…**, which creates one. **Forsake** asks first and can't be undone. Forsaken
 connections move under **Lost** at the bottom of the section.
 
+If you choose **Prove your loyalty** on Test Your Relationship, the connection shows
+**Suspended**: it gives no aid, and isn't offered when you ask for help, until you fulfil the
+iron vow the move has you swear. Fulfilling the vow lifts the suspension; giving it up forsakes
+the connection.
+
 Ironsworn keeps bonds on your character's sheet rather than as a list of people. Abstractica has
 **Bond** tracks you add like any other track.
 

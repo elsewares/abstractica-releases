@@ -23,6 +23,24 @@ system. These docs say *campaign* and *session*; here is what each system calls 
 
 A few labels stay the same everywhere: **Campaign settings** and the **Entities** tab.
 
+## The guided tutorial
+
+On a fresh install, the campaign list opens with a card: **New to Ironsworn or Starforged?** The
+tutorial sets up your first campaign with you, then plays a first scene: you make a move, roll the
+dice, and read what happens. It takes about 15 minutes, and you can stop at any point and pick up
+where you left off.
+
+- **Start the tutorial** begins it. It guides you through the steps below, so you can follow it
+  instead of this page.
+- **I know the game — skip** hides the card for good.
+
+The tutorial covers Ironsworn and Starforged. If you choose Abstractica as the game system, it
+ends once the campaign is created.
+
+To start it later, or again, use **Settings** → **Tutorials** → **Guided tutorial**, or **Start
+the guided tutorial** at the bottom of Abstractica Help. The free version holds one campaign, so
+there it can start only while you have no campaign.
+
 ## Create a campaign
 
 <Steps>
@@ -59,23 +77,23 @@ The free version holds one campaign. See [Free and licensed](/getting-started/fr
 A new campaign opens on **The Chronicle** with a short checklist: *A few things to settle before you begin.*
 
 - **Create your character** — required. Opens the character creation window for your system.
-- **Settle your truths** — Starforged only. Truths are the big facts of your setting; choose
-  each one, or click **Decide these later**.
+- **Settle your truths** — Ironsworn and Starforged. Truths are the big facts of your setting:
+  Ironsworn has 11, Starforged 14. Choose each one, or click **Decide these later**; you can
+  settle them afterwards in the **Truths** tab.
 - **Take the tour** — optional. **Show me** walks you through the screen; **No thanks** skips it.
 
-When the required steps are done, click **Create First Session**. Abstractica names it
-*Session 1* (or *Entry 1*, *Log 1*) and opens it.
+When the required steps are done, click **Create First Entry** (**Create First Log** in
+Starforged). Abstractica names it *Entry 1* (*Log 1* in Starforged) and opens it.
 
 ## The session screen
 
-- **Top:** the session title and a toggle for details such as
-  in-world date, mood, and tags.
+- **Top:** the session title.
 - **Middle:** the Chronicle — the editor where you write. Below the toolbar, a strip of scenes
   lets you jump between them.
 - **Left:** your sessions, with **+ New** to start another, and your character.
 - **Right:** the tools sidebar: Entities, Moves, Oracle, Tables, and Dice in every system;
   Generators & Procedures when your campaign has any; Clocks and Decks in Abstractica
-  campaigns; Truths in Starforged.
+  campaigns; Truths in Ironsworn and Starforged.
 - **Bottom:** the status bar, with save state, word count, and **Help**.
 
 Abstractica saves about 5 seconds after you stop typing. The status bar shows **Saved**,
@@ -104,10 +122,10 @@ the part of the game master. Try `/oracle` first.
 | `/oracle` | Asks an oracle | All systems |
 | `/table` | Rolls on a table | All systems |
 | `/roll` | Rolls dice, such as `/roll 2d10` | All systems |
-| `/move` (or `/m`) | Makes a move and rolls it | All systems |
-| `/progress` (or `/track`) | Adds a progress track | All systems |
-| `/entity` (or `/mention`) | Inserts a person, place, or thing | All systems |
-| `/asset` | Inserts an asset card | All systems |
+| `/move` (or `/m`) | Makes a move. Under **Roll on the block**, inserts it unrolled for you to roll on the block | All systems |
+| `/progress` (or `/track`; `/goal` in Abstractica) | Marks progress on one of your character's tracks | All systems |
+| `/entity` (or `/mention`, `/codex`, `/databank`, `/cast`, `/record`, depending on the system) | Mentions a person, place, or thing | All systems |
+| `/asset` | Adds an asset card to your character's sheet; nothing goes into your text | Ironsworn, Starforged |
 | `/generator` (or `/gen`), `/procedure` (or `/proc`), `/loop` | Runs a generator or procedure | Campaigns that have generators or procedures |
 | `/vow` (or `/swear`) | Swears an iron vow | Ironsworn, Starforged |
 | `/clock`, `/timer` | Adds a clock or timer | Abstractica |
@@ -123,8 +141,9 @@ straight into your text.
 
 ## Finishing for the evening
 
-When you're done, just stop: there's nothing to close. Abstractica reopens your campaign at the
-last session. Start the next one with **+ New** in the left panel.
+When you're done, stop: there's nothing to close. Next time, Abstractica opens on your campaign
+list; open the campaign and you're back in its newest session. Start the next one with **+ New**
+in the left panel.
 
 Every session stays editable, so you can open an earlier one from the left panel and amend it at
 any time. Anything you do there — drawing a card, ticking a clock, marking progress — changes the
@@ -136,5 +155,8 @@ campaign as it is now, so keeping the story consistent is up to you.
   on Windows and Linux; or the gear on the campaign list.
 - **Help:** **Help** → **Abstractica Help** (F1 on Windows and Linux, ⇧⌘/ on macOS), or the
   **Help** button in the status bar. It lists every slash command and panel, with search.
-- **Tours:** replay any guided tour from **Settings** → **Tutorials**.
+- **Tables:** **View** → **Table Viewer** (⌘T on macOS, Ctrl+T on Windows and Linux) lists every
+  table in the campaign with all its entries. See
+  [The Table Viewer](/guide/oracles-and-tables/#the-table-viewer).
+- **Tutorials:** start the guided tutorial or replay any tour from **Settings** → **Tutorials**.
 - **Back to your campaigns:** the **←** link at the top of the left panel.

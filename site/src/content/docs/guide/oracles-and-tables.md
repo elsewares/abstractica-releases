@@ -174,7 +174,26 @@ From the editor, type `/table`, then pick a table from the list. It's rolled at 
 result goes into your text.
 
 Some entries send you to a second table. Abstractica rolls that one too and shows its result
-underneath, marked with **→**.
+underneath: in your text it's marked with **→**, and in the Tables tab it's listed under
+**Subtable Results:**.
+
+## The Table Viewer
+
+To read a table instead of rolling it, open the **Table Viewer**. It's read-only: it lists every
+table loaded in the campaign, with all of its entries.
+
+- **View** → **Table Viewer**, or ⌘T on macOS and Ctrl+T on Windows and Linux. The same keys close
+  it.
+- The eye button beside **Search tables…** in the Tables tab. If you've picked a table there, the
+  viewer opens on it.
+
+The left side lists the tables by category, with a search box; the top of the window says how many
+tables are loaded. Click a table to see its description, its dice, and every entry, with the roll
+that gives it. An entry that sends you to a second table has a link: **→** and that table's
+name. Click it to open that table, and **← Back to** returns you to the one you came from.
+
+Nothing you do in the viewer rolls dice or changes your campaign. Outside a campaign it says *Open
+a campaign to view its tables.*
 
 ## What lands in your text
 
