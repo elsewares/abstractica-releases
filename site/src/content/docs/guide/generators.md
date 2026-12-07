@@ -46,7 +46,7 @@ The window lists them under *Also creating*, and **Create** makes each one its o
 ### Other ways in
 
 - **From the editor:** type `/generator` (or `/gen`) and pick one from the list. The result goes
-  into your text as a block.
+  into your text as a block, one line per field. It doesn't create an entity.
 - **From the Entities tab:** when you create a person, place or thing of a type a generator
   makes, the same dice button is at the top of the window. Where several generators make the same
   type (Starforged's 11 kinds of world all make a Planet), a list beside it chooses which one runs.
@@ -73,11 +73,16 @@ and the result appears beside the step, and the next step opens.
   is skipped when it doesn't apply.
 - **Reroll**, beside a finished step, rolls it again. Every step after it is cleared, because its
   result may have depended on this one.
-- **Reset**, at the foot of the block, starts the procedure over and undoes what it changed.
+- **Reset**, at the foot of the block, starts the procedure over.
 
-:::note
+:::caution[What Reroll and Reset put back]
 Steps that change your character, such as Make Camp's Resolve and Resources, change your
 character sheet as soon as you click them. **Reroll** and **Reset** put the sheet back.
+
+They don't remove anything a step created: a clock, a progress track, an entity such as the place
+from Explore a Site, or cards drawn from a deck stay where they are. Run the step again and you get
+a second one. Delete the first yourself if you don't want it, or shuffle the deck to return its
+cards.
 :::
 
 ## Loops

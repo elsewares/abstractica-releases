@@ -32,8 +32,8 @@ fills:
 - **Swear a vow.** *Ironsworn, Starforged.* Type `/vow` (or `/swear`), with the vow if you like:
   `/vow Find my brother`. It opens the Swear an Iron Vow move with the vow named; choose its rank
   and roll.
-- **Make a move that begins one.** Undertake a Journey, Enter the Fray and Delve the Depths in
-  Ironsworn; Make a Connection, Undertake an Expedition, Enter the Fray and Begin the Scene in
+- **Make a move that begins one.** Undertake a Journey, Enter the Fray, Draw the Circle and Delve the
+  Depths in Ironsworn; Make a Connection, Undertake an Expedition, Enter the Fray and Begin the Scene in
   Starforged; Set a Goal, Form a Bond, Begin a Journey and Face a Threat in Abstractica. The move's
   form asks you to begin a new track, with its name and rank, or to pick one you already have.
 - **Add one by hand.** On your character's sheet, click **+ Add Vow** (Ironsworn, Starforged) or
@@ -76,8 +76,12 @@ A track that ends is listed as *Completed*, or *Forsaken* (*Abandoned* in Abstra
 
 **The top bar** runs across the top of the window. It holds your vows (Ironsworn, Starforged), or
 all of your tracks (Abstractica), along with clocks, timers, conditions and Abstractica's Chaos
-Factor. **×** on a chip hides it from the bar until you next open the campaign; it doesn't delete
-anything.
+Factor. **×** on most chips, such as a track, clock, or timer, hides it from the bar until you next open
+the campaign; it doesn't delete anything. Two kinds of chip are different:
+
+- **A condition chip**, such as *Wounded*: **×** unticks that condition on your character's sheet.
+- **A carried bonus**, such as Starforged's +1 on your next move: **×** discards the bonus without
+  spending it.
 
 **The In play strip.** *Ironsworn, Starforged.* Fights, journeys, expeditions, delve sites and
 scene challenges hang below the scene strip, behind the **Progress Tracks in Play** tab, which
@@ -144,6 +148,10 @@ When `/clock` fills a clock, a message says so: *Iron Syndicate: The clock is fu
 Clocks also start from play: the Face a Threat move starts a 6-segment threat clock alongside its
 track, and the Make Camp [procedure](/guide/generators/#procedures) starts a 4-segment clock when
 the night is disturbed.
+
+A clock made without choosing a kind is a threat clock. That includes the Make Camp clock and one
+made by typing `/clock` and a name, so they have **advance?** on their chip and roll a Scene Twist
+when they fill.
 
 ### Tension clocks in Starforged
 
